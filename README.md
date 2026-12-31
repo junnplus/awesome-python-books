@@ -132,6 +132,7 @@
 
 ## Web Scraping
 - *Web Scraping with Python: A Comprehensive Guide to Data Collection Solutions* by Ryan Mitchell [English Edition](http://www.amazon.com/Web-Scraping-Python-Collecting-Modern/dp/1491910291)
+- *Browser Automation Playbook: Architecture, Reliability & Production Systems for Modern Browser Automation* by Yasaka Hanini [English Edition](https://www.amazon.com/dp/B0H9V39KT4)
 
 ## Other Awesome Lists
 - [awesome-python](https://github.com/vinta/awesome-python)
